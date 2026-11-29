@@ -7,7 +7,7 @@
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-11-28T20:55:11.094254-03:00",
+      "ultima_coleta_em": "2026-11-29T01:06:27.184419-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-11-28T20:52:58.402976-03:00",
+      "ultima_coleta_em": "2026-11-29T01:03:30.840178-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-11-28T20:53:24.542796-03:00",
+      "ultima_coleta_em": "2026-11-29T01:03:57.006012-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-11-28T20:51:08.573482-03:00",
+      "ultima_coleta_em": "2026-11-29T01:01:51.407221-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-11-28T20:51:50.760567-03:00",
+      "ultima_coleta_em": "2026-11-29T01:02:33.515498-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-11-28T20:50:05.959353-03:00",
+      "ultima_coleta_em": "2026-11-29T01:00:48.048498-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-11-28T20:50:37.263155-03:00",
+      "ultima_coleta_em": "2026-11-29T01:01:20.222849-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-11-28T20:48:43.364612-03:00",
+      "ultima_coleta_em": "2026-11-29T00:59:25.615837-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-11-28T20:48:21.921888-03:00",
+      "ultima_coleta_em": "2026-11-29T00:59:04.266255-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 9,
+      "ultima_coleta_qtd": 8,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-11-28T20:49:17.198374-03:00",
+      "ultima_coleta_em": "2026-11-29T00:59:59.393893-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -74670,6 +74670,51 @@
       "oferta_id": 65,
       "preco": 19.99,
       "registrado_em": "2026-11-28T20:52:58.402829-03:00"
+    },
+    {
+      "oferta_id": 454,
+      "preco": 749.99,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 458,
+      "preco": 21.0,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 457,
+      "preco": 16.43,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 452,
+      "preco": 20.81,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 453,
+      "preco": 25.65,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 446,
+      "preco": 17.0,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 445,
+      "preco": 26.9,
+      "registrado_em": "2026-11-29T00:59:04.265591-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 19.99,
+      "registrado_em": "2026-11-29T01:03:30.839919-03:00"
     }
   ],
   "notificacoes": [
@@ -82930,7 +82975,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -83000,7 +83045,7 @@
     },
     "445": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-26T23:27:30.902889-03:00",
       "desconto_pct": 59,
       "fonte": "promobit",
@@ -83014,7 +83059,7 @@
     },
     "446": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-27T08:08:16.540639-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -83112,7 +83157,7 @@
     },
     "452": {
       "ativa": false,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-28T07:33:46.394492-03:00",
       "desconto_pct": 62,
       "fonte": "promobit",
@@ -83126,7 +83171,7 @@
     },
     "453": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-28T07:33:46.394492-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -83140,7 +83185,7 @@
     },
     "454": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-28T15:23:58.150712-03:00",
       "desconto_pct": 32,
       "fonte": "promobit",
@@ -83182,7 +83227,7 @@
     },
     "457": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-28T15:23:58.150712-03:00",
       "desconto_pct": 75,
       "fonte": "promobit",
@@ -83196,7 +83241,7 @@
     },
     "458": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:48:07.118376-03:00",
+      "atualizada_em": "2026-11-29T00:59:04.265591-03:00",
       "coletada_em": "2026-11-28T20:48:07.118376-03:00",
       "desconto_pct": 58,
       "fonte": "promobit",
@@ -83504,7 +83549,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-11-28T20:52:58.402829-03:00",
+      "atualizada_em": "2026-11-29T01:03:30.839919-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 46,
       "fonte": "americanas",
