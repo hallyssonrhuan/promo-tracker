@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 459,
+    "oferta": 461,
     "produto": 192
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-11-29T10:04:16.774157-03:00",
+      "ultima_coleta_em": "2026-11-29T18:14:22.582898-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-11-29T10:02:36.255591-03:00",
+      "ultima_coleta_em": "2026-11-29T18:12:18.962641-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-11-29T10:03:02.335611-03:00",
+      "ultima_coleta_em": "2026-11-29T18:12:45.471088-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-11-29T10:00:43.939260-03:00",
+      "ultima_coleta_em": "2026-11-29T18:10:34.737414-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-11-29T10:01:25.989251-03:00",
+      "ultima_coleta_em": "2026-11-29T18:11:17.697206-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-11-29T09:59:40.377591-03:00",
+      "ultima_coleta_em": "2026-11-29T18:09:31.118100-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-11-29T10:00:12.719974-03:00",
+      "ultima_coleta_em": "2026-11-29T18:10:02.951377-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-11-29T09:58:18.769311-03:00",
+      "ultima_coleta_em": "2026-11-29T18:08:08.482640-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-11-29T09:57:57.453545-03:00",
+      "ultima_coleta_em": "2026-11-29T18:07:46.980922-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 7,
+      "ultima_coleta_qtd": 8,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-11-29T09:58:52.062868-03:00",
+      "ultima_coleta_em": "2026-11-29T18:08:42.380890-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -74755,6 +74755,51 @@
       "oferta_id": 65,
       "preco": 19.99,
       "registrado_em": "2026-11-29T10:02:36.255331-03:00"
+    },
+    {
+      "oferta_id": 454,
+      "preco": 749.99,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 459,
+      "preco": 256.23,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 460,
+      "preco": 55.0,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 458,
+      "preco": 21.0,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 457,
+      "preco": 16.43,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 452,
+      "preco": 20.81,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 453,
+      "preco": 25.65,
+      "registrado_em": "2026-11-29T18:07:37.928460-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 19.99,
+      "registrado_em": "2026-11-29T18:12:18.962415-03:00"
     }
   ],
   "notificacoes": [
@@ -77702,6 +77747,20 @@
       "enviada_em": "2026-11-28T20:48:21.921691-03:00",
       "erro": "telegram: chat=-1003941125017: ",
       "oferta_id": 458,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-11-29T18:07:43.047980-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 459,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-11-29T18:07:46.980769-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 460,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -83015,7 +83074,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -83197,7 +83256,7 @@
     },
     "452": {
       "ativa": false,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-28T07:33:46.394492-03:00",
       "desconto_pct": 62,
       "fonte": "promobit",
@@ -83211,7 +83270,7 @@
     },
     "453": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-28T07:33:46.394492-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -83225,7 +83284,7 @@
     },
     "454": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-28T15:23:58.150712-03:00",
       "desconto_pct": 32,
       "fonte": "promobit",
@@ -83267,7 +83326,7 @@
     },
     "457": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-28T15:23:58.150712-03:00",
       "desconto_pct": 75,
       "fonte": "promobit",
@@ -83281,7 +83340,7 @@
     },
     "458": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T09:57:57.452901-03:00",
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
       "coletada_em": "2026-11-28T20:48:07.118376-03:00",
       "desconto_pct": 58,
       "fonte": "promobit",
@@ -83292,6 +83351,20 @@
       "preco_de": 49.9,
       "produto_id": 5,
       "url": "https://www.promobit.com.br/oferta/meu-cacho-minha-vida-condicionador-500g-lola-cosmetics-3274829/"
+    },
+    "459": {
+      "ativa": true,
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
+      "coletada_em": "2026-11-29T18:07:37.928460-03:00",
+      "desconto_pct": 66,
+      "fonte": "promobit",
+      "hash_unico": "ac238737c7fc982ddd947c81fda68b22",
+      "id": 459,
+      "loja": "Mercado Livre",
+      "preco_atual": 256.23,
+      "preco_de": 749.88,
+      "produto_id": 150,
+      "url": "https://www.promobit.com.br/oferta/tenis-fila-racer-speedzone-running-masculino-3276039/"
     },
     "46": {
       "ativa": false,
@@ -83306,6 +83379,20 @@
       "preco_de": 499.99,
       "produto_id": 22,
       "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-excite-11-feminino-2861414/"
+    },
+    "460": {
+      "ativa": true,
+      "atualizada_em": "2026-11-29T18:07:37.928460-03:00",
+      "coletada_em": "2026-11-29T18:07:37.928460-03:00",
+      "desconto_pct": 54,
+      "fonte": "promobit",
+      "hash_unico": "aac1098ab398d520c84e22cf3f012627",
+      "id": 460,
+      "loja": "Amazon",
+      "preco_atual": 55.0,
+      "preco_de": 119.9,
+      "produto_id": 52,
+      "url": "https://www.promobit.com.br/oferta/kit-morte-subita-shampoo-condicionador-spray-reparacao-lola-from-rio-3277329/"
     },
     "47": {
       "ativa": false,
@@ -83589,7 +83676,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-11-29T10:02:36.255331-03:00",
+      "atualizada_em": "2026-11-29T18:12:18.962415-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 46,
       "fonte": "americanas",
