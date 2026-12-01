@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 463,
-    "produto": 192
+    "oferta": 466,
+    "produto": 194
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-11-30T09:24:22.735050-03:00",
+      "ultima_coleta_em": "2026-11-30T23:22:31.035004-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-11-30T09:21:26.059992-03:00",
+      "ultima_coleta_em": "2026-11-30T23:19:34.596435-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-11-30T09:21:52.231809-03:00",
+      "ultima_coleta_em": "2026-11-30T23:20:00.921360-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-11-30T09:19:35.219678-03:00",
+      "ultima_coleta_em": "2026-11-30T23:17:40.584883-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-11-30T09:20:17.353365-03:00",
+      "ultima_coleta_em": "2026-11-30T23:18:23.205300-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-11-30T09:18:32.387014-03:00",
+      "ultima_coleta_em": "2026-11-30T23:16:36.489584-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-11-30T09:19:03.873844-03:00",
+      "ultima_coleta_em": "2026-11-30T23:17:08.855931-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-11-30T09:17:10.007425-03:00",
+      "ultima_coleta_em": "2026-11-30T23:15:13.852569-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,7 +71,7 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-11-30T09:16:48.668836-03:00",
+      "ultima_coleta_em": "2026-11-30T23:14:52.271410-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 8,
       "ultima_coleta_status": "ok"
@@ -79,7 +79,7 @@
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-11-30T09:17:43.764688-03:00",
+      "ultima_coleta_em": "2026-11-30T23:15:47.662127-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -74885,6 +74885,51 @@
       "oferta_id": 65,
       "preco": 19.99,
       "registrado_em": "2026-11-30T09:21:26.059771-03:00"
+    },
+    {
+      "oferta_id": 463,
+      "preco": 224.0,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 460,
+      "preco": 55.0,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 458,
+      "preco": 21.0,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 464,
+      "preco": 24.86,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 465,
+      "preco": 19.06,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 462,
+      "preco": 15.81,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 457,
+      "preco": 16.43,
+      "registrado_em": "2026-11-30T23:14:38.557695-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 19.99,
+      "registrado_em": "2026-11-30T23:19:34.596239-03:00"
     }
   ],
   "notificacoes": [
@@ -77860,6 +77905,27 @@
       "enviada_em": "2026-11-30T09:16:48.668615-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 461,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-11-30T23:14:43.959520-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 465,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-11-30T23:14:48.118789-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 464,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-11-30T23:14:52.271258-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 463,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -83173,7 +83239,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -83425,7 +83491,7 @@
     },
     "457": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
       "coletada_em": "2026-11-28T15:23:58.150712-03:00",
       "desconto_pct": 75,
       "fonte": "promobit",
@@ -83439,7 +83505,7 @@
     },
     "458": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
       "coletada_em": "2026-11-28T20:48:07.118376-03:00",
       "desconto_pct": 58,
       "fonte": "promobit",
@@ -83481,7 +83547,7 @@
     },
     "460": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
       "coletada_em": "2026-11-29T18:07:37.928460-03:00",
       "desconto_pct": 54,
       "fonte": "promobit",
@@ -83509,7 +83575,7 @@
     },
     "462": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:16:39.991662-03:00",
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
       "coletada_em": "2026-11-30T09:16:39.991662-03:00",
       "desconto_pct": 65,
       "fonte": "promobit",
@@ -83520,6 +83586,48 @@
       "preco_de": 44.9,
       "produto_id": 133,
       "url": "https://www.promobit.com.br/oferta/pinga-cenoura-e-oliva-oleo-50ml-lola-cosmetics-3278632/"
+    },
+    "463": {
+      "ativa": true,
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
+      "coletada_em": "2026-11-30T23:14:38.557695-03:00",
+      "desconto_pct": 63,
+      "fonte": "promobit",
+      "hash_unico": "26450e4b68aaf85cd7e2d80055ad5ffc",
+      "id": 463,
+      "loja": "Mercado Livre",
+      "preco_atual": 224.0,
+      "preco_de": 599.99,
+      "produto_id": 192,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-questar-4-adidas-3282510/"
+    },
+    "464": {
+      "ativa": true,
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
+      "coletada_em": "2026-11-30T23:14:38.557695-03:00",
+      "desconto_pct": 64,
+      "fonte": "promobit",
+      "hash_unico": "8cb9bafc9a83735f2d809cfa7cec5830",
+      "id": 464,
+      "loja": "Amazon",
+      "preco_atual": 24.86,
+      "preco_de": 69.9,
+      "produto_id": 193,
+      "url": "https://www.promobit.com.br/oferta/plot-twist-creme-modelador-de-buriti-480g-lola-cosmetics-3282764/"
+    },
+    "465": {
+      "ativa": true,
+      "atualizada_em": "2026-11-30T23:14:38.557695-03:00",
+      "coletada_em": "2026-11-30T23:14:38.557695-03:00",
+      "desconto_pct": 68,
+      "fonte": "promobit",
+      "hash_unico": "37dbf6606b5b966bd326de0696d7d850",
+      "id": 465,
+      "loja": "Amazon",
+      "preco_atual": 19.06,
+      "preco_de": 59.9,
+      "produto_id": 175,
+      "url": "https://www.promobit.com.br/oferta/leave-in-em-spray-lola-cosmetics-rapunzel-milk-250ml-3279992/"
     },
     "47": {
       "ativa": false,
@@ -83803,7 +83911,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-11-30T09:21:26.059771-03:00",
+      "atualizada_em": "2026-11-30T23:19:34.596239-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 46,
       "fonte": "americanas",
@@ -85261,6 +85369,24 @@
       "marca": "Adidas",
       "titulo_normalizado": "adidas adizero evo sl atr fem",
       "titulo_original": "ADIDAS ADIZERO EVO SL ATR fem."
+    },
+    "192": {
+      "categoria": "corrida",
+      "criado_em": "2026-11-30T23:14:38.557788-03:00",
+      "id": 192,
+      "imagem_url": "https://i.promobit.com.br/268/672071635617960798154060397565.png",
+      "marca": "Adidas",
+      "titulo_normalizado": "tenis de corrida feminino questar 4 adidas",
+      "titulo_original": "Tênis De Corrida Feminino Questar 4 Adidas"
+    },
+    "193": {
+      "categoria": "cabelo",
+      "criado_em": "2026-11-30T23:14:38.558112-03:00",
+      "id": 193,
+      "imagem_url": "https://i.promobit.com.br/268/930833848917960825599602177766.jpg",
+      "marca": "Lola Cosmetics",
+      "titulo_normalizado": "plot twist creme modelador de buriti 480g lola cosmetics",
+      "titulo_original": "Plot Twist Creme Modelador de Buriti 480g, Lola Cosmetics"
     },
     "2": {
       "categoria": "cabelo",
