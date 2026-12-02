@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 472,
-    "produto": 195
+    "oferta": 475,
+    "produto": 196
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-01T16:22:44.174475-03:00",
+      "ultima_coleta_em": "2026-12-02T12:45:09.511278-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,15 +15,15 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-01T16:21:24.606190-03:00",
+      "ultima_coleta_em": "2026-12-02T12:43:49.834512-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 1,
+      "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
     },
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-01T16:21:50.738604-03:00",
+      "ultima_coleta_em": "2026-12-02T12:44:16.217784-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-01T16:19:23.379557-03:00",
+      "ultima_coleta_em": "2026-12-02T12:41:58.833673-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-01T16:20:05.785097-03:00",
+      "ultima_coleta_em": "2026-12-02T12:42:41.167017-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-01T16:18:20.312420-03:00",
+      "ultima_coleta_em": "2026-12-02T12:40:55.018303-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-01T16:18:52.017558-03:00",
+      "ultima_coleta_em": "2026-12-02T12:41:27.407803-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-01T16:16:56.976593-03:00",
+      "ultima_coleta_em": "2026-12-02T12:39:31.833955-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-01T16:16:35.614555-03:00",
+      "ultima_coleta_em": "2026-12-02T12:39:10.216123-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 7,
+      "ultima_coleta_qtd": 8,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-01T16:17:31.069996-03:00",
+      "ultima_coleta_em": "2026-12-02T12:40:06.103726-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -74970,6 +74970,51 @@
       "oferta_id": 65,
       "preco": 19.99,
       "registrado_em": "2026-12-01T16:21:24.605938-03:00"
+    },
+    {
+      "oferta_id": 468,
+      "preco": 247.18,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 469,
+      "preco": 18.29,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 472,
+      "preco": 19.71,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 473,
+      "preco": 12.07,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 470,
+      "preco": 24.21,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 471,
+      "preco": 17.57,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-02T12:38:56.067874-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 37.29,
+      "registrado_em": "2026-12-02T12:46:06.008202-03:00"
     }
   ],
   "notificacoes": [
@@ -77994,6 +78039,27 @@
       "enviada_em": "2026-12-01T16:16:35.614289-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 466,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-02T12:39:01.412583-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 472,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-02T12:39:06.058351-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 473,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-02T12:39:10.215974-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 474,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -83082,8 +83148,8 @@
       "url": "https://www.promobit.com.br/oferta/pinga-cenoura-e-oliva-oleo-50ml-lola-cosmetics-3238729/"
     },
     "426": {
-      "ativa": true,
-      "atualizada_em": "2026-11-22T18:11:40.631822-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-02T12:45:14.830896-03:00",
       "coletada_em": "2026-11-21T21:43:26.262475-03:00",
       "desconto_pct": 37,
       "fonte": "promobit",
@@ -83307,7 +83373,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-12-01T16:16:17.895263-03:00",
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -83727,7 +83793,7 @@
     },
     "468": {
       "ativa": true,
-      "atualizada_em": "2026-12-01T16:16:17.895263-03:00",
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 67,
       "fonte": "promobit",
@@ -83741,7 +83807,7 @@
     },
     "469": {
       "ativa": true,
-      "atualizada_em": "2026-12-01T16:16:17.895263-03:00",
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 54,
       "fonte": "promobit",
@@ -83769,7 +83835,7 @@
     },
     "470": {
       "ativa": true,
-      "atualizada_em": "2026-12-01T16:16:17.895263-03:00",
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 63,
       "fonte": "promobit",
@@ -83782,8 +83848,8 @@
       "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-450g-lola-cosmetics-3285111/"
     },
     "471": {
-      "ativa": false,
-      "atualizada_em": "2026-12-01T16:16:17.895263-03:00",
+      "ativa": true,
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 61,
       "fonte": "promobit",
@@ -83794,6 +83860,48 @@
       "preco_de": 44.9,
       "produto_id": 133,
       "url": "https://www.promobit.com.br/oferta/pinga-cenoura-e-oliva-oleo-50ml-lola-cosmetics-3285035/"
+    },
+    "472": {
+      "ativa": true,
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
+      "coletada_em": "2026-12-02T12:38:56.067874-03:00",
+      "desconto_pct": 67,
+      "fonte": "promobit",
+      "hash_unico": "2141cab2d589eb49ca8fce30cf3e95a4",
+      "id": 472,
+      "loja": "Amazon",
+      "preco_atual": 19.71,
+      "preco_de": 59.9,
+      "produto_id": 175,
+      "url": "https://www.promobit.com.br/oferta/leave-in-em-spray-lola-cosmetics-rapunzel-milk-250ml-3285737/"
+    },
+    "473": {
+      "ativa": true,
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
+      "coletada_em": "2026-12-02T12:38:56.067874-03:00",
+      "desconto_pct": 60,
+      "fonte": "promobit",
+      "hash_unico": "b64516d4c6fb5d6db1f3b1951f5cda7a",
+      "id": 473,
+      "loja": "Amazon",
+      "preco_atual": 12.07,
+      "preco_de": 29.9,
+      "produto_id": 174,
+      "url": "https://www.promobit.com.br/oferta/ela-e-carioca-mini-proteina-capilar-90ml-lola-cosmetics-3285663/"
+    },
+    "474": {
+      "ativa": true,
+      "atualizada_em": "2026-12-02T12:38:56.067874-03:00",
+      "coletada_em": "2026-12-02T12:38:56.067874-03:00",
+      "desconto_pct": 55,
+      "fonte": "promobit",
+      "hash_unico": "30ae82a41cce66751024d73faa3efb33",
+      "id": 474,
+      "loja": "Nike",
+      "preco_atual": 179.99,
+      "preco_de": 399.99,
+      "produto_id": 195,
+      "url": "https://www.promobit.com.br/oferta/tenis-nike-star-runner-4-infantil-3286011/"
     },
     "48": {
       "ativa": false,
@@ -84063,14 +84171,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-01T16:21:24.605938-03:00",
+      "atualizada_em": "2026-12-02T12:46:06.008167-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 46,
+      "desconto_pct": 0,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 19.99,
+      "preco_atual": 37.29,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
@@ -85548,6 +85656,15 @@
       "marca": "Nike",
       "titulo_normalizado": "nike vomero plus fem",
       "titulo_original": "NIKE VOMERO PLUS fem."
+    },
+    "195": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-02T12:38:56.068298-03:00",
+      "id": 195,
+      "imagem_url": "https://i.promobit.com.br/268/135715607617961678837415205985.png",
+      "marca": "Nike",
+      "titulo_normalizado": "tenis nike star runner 4 infantil",
+      "titulo_original": "Tênis Nike Star Runner 4 Infantil"
     },
     "2": {
       "categoria": "cabelo",
