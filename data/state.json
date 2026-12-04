@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 486,
+    "oferta": 487,
     "produto": 200
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-04T06:21:47.060408-03:00",
+      "ultima_coleta_em": "2026-12-04T15:05:52.321845-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-04T06:19:35.054667-03:00",
+      "ultima_coleta_em": "2026-12-04T15:04:32.347689-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-04T06:20:01.079043-03:00",
+      "ultima_coleta_em": "2026-12-04T15:04:58.555589-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-04T06:17:43.937051-03:00",
+      "ultima_coleta_em": "2026-12-04T15:01:50.146180-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-04T06:18:25.546176-03:00",
+      "ultima_coleta_em": "2026-12-04T15:02:32.445451-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-04T06:16:41.524977-03:00",
+      "ultima_coleta_em": "2026-12-04T15:00:45.806801-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-04T06:17:12.745640-03:00",
+      "ultima_coleta_em": "2026-12-04T15:01:18.773843-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-04T06:15:19.789189-03:00",
+      "ultima_coleta_em": "2026-12-04T14:59:21.183522-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-04T06:14:58.463078-03:00",
+      "ultima_coleta_em": "2026-12-04T14:58:59.650273-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 17,
+      "ultima_coleta_qtd": 16,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-04T06:15:53.148358-03:00",
+      "ultima_coleta_em": "2026-12-04T14:59:56.204749-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -75150,6 +75150,86 @@
       "oferta_id": 474,
       "preco": 179.99,
       "registrado_em": "2026-12-04T06:14:28.074157-03:00"
+    },
+    {
+      "oferta_id": 486,
+      "preco": 218.69,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 480,
+      "preco": 399.99,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 481,
+      "preco": 263.15,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 482,
+      "preco": 17.1,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 475,
+      "preco": 20.8,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 476,
+      "preco": 16.06,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 477,
+      "preco": 20.59,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 485,
+      "preco": 18.28,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 478,
+      "preco": 24.99,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 472,
+      "preco": 19.71,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 473,
+      "preco": 12.07,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 470,
+      "preco": 24.21,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 471,
+      "preco": 17.57,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-04T14:58:53.999918-03:00"
     }
   ],
   "notificacoes": [
@@ -78272,6 +78352,13 @@
       "enviada_em": "2026-12-04T06:14:58.462919-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 481,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-04T14:58:59.650060-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 486,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -83585,7 +83672,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -84047,7 +84134,7 @@
     },
     "470": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 63,
       "fonte": "promobit",
@@ -84061,7 +84148,7 @@
     },
     "471": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-01T16:16:17.895263-03:00",
       "desconto_pct": 61,
       "fonte": "promobit",
@@ -84075,7 +84162,7 @@
     },
     "472": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 67,
       "fonte": "promobit",
@@ -84089,7 +84176,7 @@
     },
     "473": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -84103,7 +84190,7 @@
     },
     "474": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -84117,7 +84204,7 @@
     },
     "475": {
       "ativa": false,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 48,
       "fonte": "promobit",
@@ -84131,7 +84218,7 @@
     },
     "476": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -84145,7 +84232,7 @@
     },
     "477": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 48,
       "fonte": "promobit",
@@ -84159,7 +84246,7 @@
     },
     "478": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 61,
       "fonte": "promobit",
@@ -84172,8 +84259,8 @@
       "url": "https://www.promobit.com.br/oferta/milagre-creme-para-pentear-450g-lola-cosmetics-3290144/"
     },
     "479": {
-      "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-04T15:06:57.960500-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -84201,7 +84288,7 @@
     },
     "480": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 33,
       "fonte": "promobit",
@@ -84215,7 +84302,7 @@
     },
     "481": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 25,
       "fonte": "promobit",
@@ -84229,7 +84316,7 @@
     },
     "482": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 57,
       "fonte": "promobit",
@@ -84243,7 +84330,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -84256,8 +84343,8 @@
       "url": "https://www.promobit.com.br/oferta/condicionador-250ml-lola-cosmetics-morte-subita-3291987/"
     },
     "484": {
-      "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-04T15:07:18.081919-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 72,
       "fonte": "promobit",
@@ -84271,7 +84358,7 @@
     },
     "485": {
       "ativa": true,
-      "atualizada_em": "2026-12-04T06:14:28.074157-03:00",
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 67,
       "fonte": "promobit",
@@ -84282,6 +84369,20 @@
       "preco_de": 54.9,
       "produto_id": 177,
       "url": "https://www.promobit.com.br/oferta/xapadinha-leave-in-balsamo-disciplinante-200ml-lola-cosmetics-3292402/"
+    },
+    "486": {
+      "ativa": true,
+      "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
+      "coletada_em": "2026-12-04T14:58:53.999918-03:00",
+      "desconto_pct": 45,
+      "fonte": "promobit",
+      "hash_unico": "c3af4d996e16718da8eaeeaf3330d619",
+      "id": 486,
+      "loja": "Netshoes",
+      "preco_atual": 218.69,
+      "preco_de": 399.99,
+      "produto_id": 67,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-mizuno-atlantis-2-feminino-3294218/"
     },
     "49": {
       "ativa": false,
