@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 490,
+    "oferta": 492,
     "produto": 201
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-05T14:25:48.369051-03:00",
+      "ultima_coleta_em": "2026-12-05T20:24:16.039372-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-05T14:24:29.046906-03:00",
+      "ultima_coleta_em": "2026-12-05T20:22:56.767451-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-05T14:24:54.994689-03:00",
+      "ultima_coleta_em": "2026-12-05T20:23:23.211774-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-05T14:22:33.068403-03:00",
+      "ultima_coleta_em": "2026-12-05T20:21:11.827608-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-05T14:23:15.319542-03:00",
+      "ultima_coleta_em": "2026-12-05T20:21:53.944434-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-05T14:21:30.627292-03:00",
+      "ultima_coleta_em": "2026-12-05T20:20:08.725279-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-05T14:22:01.859414-03:00",
+      "ultima_coleta_em": "2026-12-05T20:20:40.243495-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-05T14:20:06.722905-03:00",
+      "ultima_coleta_em": "2026-12-05T20:18:45.554500-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-05T14:19:45.287798-03:00",
+      "ultima_coleta_em": "2026-12-05T20:18:23.949288-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 12,
+      "ultima_coleta_qtd": 13,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-05T14:20:41.403777-03:00",
+      "ultima_coleta_em": "2026-12-05T20:19:19.739257-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -75410,6 +75410,71 @@
       "oferta_id": 474,
       "preco": 179.99,
       "registrado_em": "2026-12-05T14:19:35.520418-03:00"
+    },
+    {
+      "oferta_id": 490,
+      "preco": 219.99,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 491,
+      "preco": 249.0,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 486,
+      "preco": 218.69,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 488,
+      "preco": 274.0,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 482,
+      "preco": 17.1,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 475,
+      "preco": 20.8,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 476,
+      "preco": 16.06,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 440,
+      "preco": 20.93,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 489,
+      "preco": 22.49,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 487,
+      "preco": 14.45,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 485,
+      "preco": 18.28,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-05T20:18:13.914892-03:00"
     }
   ],
   "notificacoes": [
@@ -78560,6 +78625,20 @@
       "enviada_em": "2026-12-05T14:19:45.287509-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 488,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-05T20:18:19.741848-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 490,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-05T20:18:23.949104-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 491,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -83873,7 +83952,7 @@
     },
     "440": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-11-26T07:48:24.310144-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -84391,7 +84470,7 @@
     },
     "474": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -84405,7 +84484,7 @@
     },
     "475": {
       "ativa": false,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 48,
       "fonte": "promobit",
@@ -84419,7 +84498,7 @@
     },
     "476": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -84502,7 +84581,7 @@
       "url": "https://www.promobit.com.br/oferta/tenis-feminino-fila-breeze-racer-original-corrida-speed-running-treino-esportivo-3292185/"
     },
     "481": {
-      "ativa": true,
+      "ativa": false,
       "atualizada_em": "2026-12-04T14:58:53.999918-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 25,
@@ -84517,7 +84596,7 @@
     },
     "482": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 57,
       "fonte": "promobit",
@@ -84531,7 +84610,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -84559,7 +84638,7 @@
     },
     "485": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 67,
       "fonte": "promobit",
@@ -84573,7 +84652,7 @@
     },
     "486": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-04T14:58:53.999918-03:00",
       "desconto_pct": 45,
       "fonte": "promobit",
@@ -84587,7 +84666,7 @@
     },
     "487": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-04T21:37:44.502490-03:00",
       "desconto_pct": 59,
       "fonte": "promobit",
@@ -84601,7 +84680,7 @@
     },
     "488": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-05T14:19:35.520418-03:00",
       "desconto_pct": 63,
       "fonte": "promobit",
@@ -84615,7 +84694,7 @@
     },
     "489": {
       "ativa": true,
-      "atualizada_em": "2026-12-05T14:19:35.520418-03:00",
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
       "coletada_em": "2026-12-05T14:19:35.520418-03:00",
       "desconto_pct": 65,
       "fonte": "promobit",
@@ -84640,6 +84719,34 @@
       "preco_de": 119.9,
       "produto_id": 35,
       "url": "https://www.promobit.com.br/oferta/kit-rapunzel-lola-shampoo-250ml-tonico-de-crescimento-250ml-leave-in-250ml-2865543/"
+    },
+    "490": {
+      "ativa": true,
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
+      "coletada_em": "2026-12-05T20:18:13.914892-03:00",
+      "desconto_pct": 37,
+      "fonte": "promobit",
+      "hash_unico": "e6a030c7b591e874841c4288262d8e17",
+      "id": 490,
+      "loja": "Centauro",
+      "preco_atual": 219.99,
+      "preco_de": 349.99,
+      "produto_id": 142,
+      "url": "https://www.promobit.com.br/oferta/tenis-feminino-nike-run-defy-3297402/"
+    },
+    "491": {
+      "ativa": true,
+      "atualizada_em": "2026-12-05T20:18:13.914892-03:00",
+      "coletada_em": "2026-12-05T20:18:13.914892-03:00",
+      "desconto_pct": 29,
+      "fonte": "promobit",
+      "hash_unico": "21d0cde5e0e6c0b400c0787693694578",
+      "id": 491,
+      "loja": "Mercado Livre",
+      "preco_atual": 249.0,
+      "preco_de": 349.99,
+      "produto_id": 9,
+      "url": "https://www.promobit.com.br/oferta/tenis-nike-run-defy-feminino-3297048/"
     },
     "5": {
       "ativa": false,
