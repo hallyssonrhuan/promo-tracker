@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 495,
+    "oferta": 497,
     "produto": 202
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-06T10:04:20.167231-03:00",
+      "ultima_coleta_em": "2026-12-06T18:10:04.005009-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-06T10:02:50.974128-03:00",
+      "ultima_coleta_em": "2026-12-06T18:08:45.864548-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-06T10:03:17.134918-03:00",
+      "ultima_coleta_em": "2026-12-06T18:09:11.718831-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-06T10:00:58.762991-03:00",
+      "ultima_coleta_em": "2026-12-06T18:06:59.633299-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-06T10:01:41.149167-03:00",
+      "ultima_coleta_em": "2026-12-06T18:07:41.660979-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-06T09:59:56.178841-03:00",
+      "ultima_coleta_em": "2026-12-06T18:05:54.762701-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-06T10:00:27.573789-03:00",
+      "ultima_coleta_em": "2026-12-06T18:06:28.458196-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-06T09:58:32.003739-03:00",
+      "ultima_coleta_em": "2026-12-06T18:04:33.228147-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-06T09:58:10.546716-03:00",
+      "ultima_coleta_em": "2026-12-06T18:04:11.846888-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 14,
+      "ultima_coleta_qtd": 16,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-06T09:59:06.647728-03:00",
+      "ultima_coleta_em": "2026-12-06T18:05:06.481120-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -75615,6 +75615,86 @@
       "oferta_id": 474,
       "preco": 179.99,
       "registrado_em": "2026-12-06T09:57:55.372964-03:00"
+    },
+    {
+      "oferta_id": 490,
+      "preco": 219.99,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 491,
+      "preco": 249.0,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 486,
+      "preco": 218.69,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 488,
+      "preco": 274.0,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 492,
+      "preco": 16.46,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 482,
+      "preco": 17.1,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 475,
+      "preco": 20.8,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 476,
+      "preco": 16.06,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 495,
+      "preco": 17.01,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 496,
+      "preco": 18.9,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 493,
+      "preco": 21.75,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 494,
+      "preco": 19.57,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 489,
+      "preco": 22.49,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 487,
+      "preco": 14.45,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-06T18:04:07.354554-03:00"
     }
   ],
   "notificacoes": [
@@ -78800,6 +78880,13 @@
       "enviada_em": "2026-12-06T09:58:10.546551-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 492,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-06T18:04:11.846775-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 495,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -84631,7 +84718,7 @@
     },
     "474": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -84645,7 +84732,7 @@
     },
     "475": {
       "ativa": false,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 48,
       "fonte": "promobit",
@@ -84659,7 +84746,7 @@
     },
     "476": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -84757,7 +84844,7 @@
     },
     "482": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 57,
       "fonte": "promobit",
@@ -84771,7 +84858,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -84813,7 +84900,7 @@
     },
     "486": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-04T14:58:53.999918-03:00",
       "desconto_pct": 45,
       "fonte": "promobit",
@@ -84827,7 +84914,7 @@
     },
     "487": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-04T21:37:44.502490-03:00",
       "desconto_pct": 59,
       "fonte": "promobit",
@@ -84841,7 +84928,7 @@
     },
     "488": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-05T14:19:35.520418-03:00",
       "desconto_pct": 63,
       "fonte": "promobit",
@@ -84855,7 +84942,7 @@
     },
     "489": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-05T14:19:35.520418-03:00",
       "desconto_pct": 65,
       "fonte": "promobit",
@@ -84883,7 +84970,7 @@
     },
     "490": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-05T20:18:13.914892-03:00",
       "desconto_pct": 37,
       "fonte": "promobit",
@@ -84897,7 +84984,7 @@
     },
     "491": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-05T20:18:13.914892-03:00",
       "desconto_pct": 29,
       "fonte": "promobit",
@@ -84911,7 +84998,7 @@
     },
     "492": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-06T09:57:55.372964-03:00",
       "desconto_pct": 59,
       "fonte": "promobit",
@@ -84925,7 +85012,7 @@
     },
     "493": {
       "ativa": false,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-06T09:57:55.372964-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -84939,7 +85026,7 @@
     },
     "494": {
       "ativa": true,
-      "atualizada_em": "2026-12-06T09:57:55.372964-03:00",
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-06T09:57:55.372964-03:00",
       "desconto_pct": 64,
       "fonte": "promobit",
@@ -84950,6 +85037,34 @@
       "preco_de": 54.9,
       "produto_id": 16,
       "url": "https://www.promobit.com.br/oferta/danos-vorazes-leave-in-200ml-lola-cosmetics-3297802/"
+    },
+    "495": {
+      "ativa": true,
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
+      "coletada_em": "2026-12-06T18:04:07.354554-03:00",
+      "desconto_pct": 66,
+      "fonte": "promobit",
+      "hash_unico": "3f5c31271ec2214b2e57a4d5302af36e",
+      "id": 495,
+      "loja": "Amazon",
+      "preco_atual": 17.01,
+      "preco_de": 49.9,
+      "produto_id": 20,
+      "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-200g-lola-cosmetics-3298146/"
+    },
+    "496": {
+      "ativa": false,
+      "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
+      "coletada_em": "2026-12-06T18:04:07.354554-03:00",
+      "desconto_pct": 62,
+      "fonte": "promobit",
+      "hash_unico": "bcbc9c1e24be97dc4fac3ed867692e59",
+      "id": 496,
+      "loja": "Amazon",
+      "preco_atual": 18.9,
+      "preco_de": 49.9,
+      "produto_id": 20,
+      "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-200g-lola-cosmetics-3298074/"
     },
     "5": {
       "ativa": false,
