@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 504,
+    "oferta": 509,
     "produto": 203
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-09T04:03:33.516887-03:00",
+      "ultima_coleta_em": "2026-12-09T19:04:31.069019-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-09T04:02:15.316308-03:00",
+      "ultima_coleta_em": "2026-12-09T19:03:12.953780-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-09T04:02:41.428848-03:00",
+      "ultima_coleta_em": "2026-12-09T19:03:39.176139-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-09T04:00:23.462908-03:00",
+      "ultima_coleta_em": "2026-12-09T19:01:05.890851-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-09T04:01:05.399335-03:00",
+      "ultima_coleta_em": "2026-12-09T19:01:48.185126-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-09T03:59:20.089284-03:00",
+      "ultima_coleta_em": "2026-12-09T19:00:03.197531-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-09T03:59:52.322088-03:00",
+      "ultima_coleta_em": "2026-12-09T19:00:34.698067-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-09T03:57:57.398997-03:00",
+      "ultima_coleta_em": "2026-12-09T18:58:38.027364-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-09T03:57:35.969865-03:00",
+      "ultima_coleta_em": "2026-12-09T18:58:16.564852-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 8,
+      "ultima_coleta_qtd": 10,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-09T03:58:31.310984-03:00",
+      "ultima_coleta_em": "2026-12-09T18:59:13.634794-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76000,6 +76000,56 @@
       "oferta_id": 474,
       "preco": 179.99,
       "registrado_em": "2026-12-09T03:57:35.969289-03:00"
+    },
+    {
+      "oferta_id": 504,
+      "preco": 656.53,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 502,
+      "preco": 499.99,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 505,
+      "preco": 254.0,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 506,
+      "preco": 14.45,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 503,
+      "preco": 18.66,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 507,
+      "preco": 16.76,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 508,
+      "preco": 18.04,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 498,
+      "preco": 28.81,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
+    },
+    {
+      "oferta_id": 474,
+      "preco": 179.99,
+      "registrado_em": "2026-12-09T18:57:56.533722-03:00"
     }
   ],
   "notificacoes": [
@@ -79241,6 +79291,34 @@
       "enviada_em": "2026-12-08T19:29:38.263327-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 502,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-09T18:58:02.834435-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 507,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-09T18:58:07.424865-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 505,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-09T18:58:12.065481-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 506,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-09T18:58:16.564593-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 504,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -85072,7 +85150,7 @@
     },
     "474": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T03:57:35.969289-03:00",
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
       "coletada_em": "2026-12-02T12:38:56.067874-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -85099,7 +85177,7 @@
       "url": "https://www.promobit.com.br/oferta/danos-vorazes-shampoo-250ml-lola-cosmetics-3291270/"
     },
     "476": {
-      "ativa": true,
+      "ativa": false,
       "atualizada_em": "2026-12-07T08:51:32.126821-03:00",
       "coletada_em": "2026-12-03T14:28:57.450738-03:00",
       "desconto_pct": 60,
@@ -85212,7 +85290,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T03:57:35.969289-03:00",
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85281,7 +85359,7 @@
       "url": "https://www.promobit.com.br/oferta/xapadinha-mascara-capilar-disciplinante-100g-lola-cosmetics-3294783/"
     },
     "488": {
-      "ativa": true,
+      "ativa": false,
       "atualizada_em": "2026-12-06T18:04:07.354554-03:00",
       "coletada_em": "2026-12-05T14:19:35.520418-03:00",
       "desconto_pct": 63,
@@ -85436,7 +85514,7 @@
     },
     "498": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T03:57:35.969289-03:00",
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
       "coletada_em": "2026-12-07T21:50:31.219710-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85520,7 +85598,7 @@
     },
     "502": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T03:57:35.969289-03:00",
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
       "coletada_em": "2026-12-08T19:29:27.701168-03:00",
       "desconto_pct": 44,
       "fonte": "promobit",
@@ -85534,7 +85612,7 @@
     },
     "503": {
       "ativa": true,
-      "atualizada_em": "2026-12-09T03:57:35.969289-03:00",
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
       "coletada_em": "2026-12-08T19:29:27.701168-03:00",
       "desconto_pct": 53,
       "fonte": "promobit",
@@ -85545,6 +85623,76 @@
       "preco_de": 39.9,
       "produto_id": 119,
       "url": "https://www.promobit.com.br/oferta/danos-vorazes-shampoo-250ml-lola-cosmetics-3304840/"
+    },
+    "504": {
+      "ativa": true,
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
+      "coletada_em": "2026-12-09T18:57:56.533722-03:00",
+      "desconto_pct": 45,
+      "fonte": "promobit",
+      "hash_unico": "feb26ee126e77312faf73d273ddfd8f4",
+      "id": 504,
+      "loja": "Mercado Livre",
+      "preco_atual": 656.53,
+      "preco_de": 1199.99,
+      "produto_id": 10,
+      "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-27-feminino-3308277/"
+    },
+    "505": {
+      "ativa": true,
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
+      "coletada_em": "2026-12-09T18:57:56.533722-03:00",
+      "desconto_pct": 66,
+      "fonte": "promobit",
+      "hash_unico": "da7011ee7e030b5e0fc9e227f25e4625",
+      "id": 505,
+      "loja": "Mercado Livre",
+      "preco_atual": 254.0,
+      "preco_de": 749.88,
+      "produto_id": 150,
+      "url": "https://www.promobit.com.br/oferta/tenis-fila-racer-speedzone-running-masculino-3308796/"
+    },
+    "506": {
+      "ativa": true,
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
+      "coletada_em": "2026-12-09T18:57:56.533722-03:00",
+      "desconto_pct": 64,
+      "fonte": "promobit",
+      "hash_unico": "66f907f08b1d2e0d0077154dbf599597",
+      "id": 506,
+      "loja": "Amazon",
+      "preco_atual": 14.45,
+      "preco_de": 39.9,
+      "produto_id": 196,
+      "url": "https://www.promobit.com.br/oferta/camomila-shampoo-250ml-lola-cosmetics-3308145/"
+    },
+    "507": {
+      "ativa": true,
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
+      "coletada_em": "2026-12-09T18:57:56.533722-03:00",
+      "desconto_pct": 74,
+      "fonte": "promobit",
+      "hash_unico": "3b9b62553759c30834ea3f4f32a3a177",
+      "id": 507,
+      "loja": "Amazon",
+      "preco_atual": 16.76,
+      "preco_de": 64.9,
+      "produto_id": 90,
+      "url": "https://www.promobit.com.br/oferta/meu-cacho-minha-vida-mascara-450g-lola-cosmetics-3309420/"
+    },
+    "508": {
+      "ativa": false,
+      "atualizada_em": "2026-12-09T18:57:56.533722-03:00",
+      "coletada_em": "2026-12-09T18:57:56.533722-03:00",
+      "desconto_pct": 72,
+      "fonte": "promobit",
+      "hash_unico": "3f2ea2ce7016f76703622410e6f62e8f",
+      "id": 508,
+      "loja": "Amazon",
+      "preco_atual": 18.04,
+      "preco_de": 64.9,
+      "produto_id": 90,
+      "url": "https://www.promobit.com.br/oferta/meu-cacho-minha-vida-mascara-450g-lola-cosmetics-3308953/"
     },
     "51": {
       "ativa": false,
