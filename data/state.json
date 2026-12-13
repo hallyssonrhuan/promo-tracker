@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 517,
-    "produto": 204
+    "oferta": 519,
+    "produto": 206
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-12T23:11:09.261082-03:00",
+      "ultima_coleta_em": "2026-12-13T12:58:48.788268-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-12T23:09:50.264948-03:00",
+      "ultima_coleta_em": "2026-12-13T12:57:31.080950-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-12T23:10:16.974910-03:00",
+      "ultima_coleta_em": "2026-12-13T12:57:57.218794-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-12T23:07:55.288258-03:00",
+      "ultima_coleta_em": "2026-12-13T12:55:44.653136-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-12T23:08:37.338868-03:00",
+      "ultima_coleta_em": "2026-12-13T12:56:26.613729-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-12T23:06:52.515431-03:00",
+      "ultima_coleta_em": "2026-12-13T12:54:41.948871-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-12T23:07:23.877212-03:00",
+      "ultima_coleta_em": "2026-12-13T12:55:13.057427-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-12T23:05:30.213723-03:00",
+      "ultima_coleta_em": "2026-12-13T12:53:19.410382-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-12T23:05:08.800524-03:00",
+      "ultima_coleta_em": "2026-12-13T12:52:57.947280-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 5,
+      "ultima_coleta_qtd": 6,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-12T23:06:03.864915-03:00",
+      "ultima_coleta_em": "2026-12-13T12:53:53.126724-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76220,6 +76220,41 @@
       "oferta_id": 65,
       "preco": 20.99,
       "registrado_em": "2026-12-12T23:09:50.264693-03:00"
+    },
+    {
+      "oferta_id": 515,
+      "preco": 313.49,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 516,
+      "preco": 161.99,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 517,
+      "preco": 514.72,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 483,
+      "preco": 19.8,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 499,
+      "preco": 20.46,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 518,
+      "preco": 134.0,
+      "registrado_em": "2026-12-13T12:52:52.381614-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 20.99,
+      "registrado_em": "2026-12-13T12:57:31.080727-03:00"
     }
   ],
   "notificacoes": [
@@ -79552,6 +79587,13 @@
       "enviada_em": "2026-12-12T23:05:08.800302-03:00",
       "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
       "oferta_id": 514,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-13T12:52:57.947122-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 517,
       "sucesso": false,
       "tipo": "nova"
     }
@@ -85523,7 +85565,7 @@
     },
     "483": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T23:04:54.799952-03:00",
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85564,8 +85606,8 @@
       "url": "https://www.promobit.com.br/oferta/xapadinha-leave-in-balsamo-disciplinante-200ml-lola-cosmetics-3292402/"
     },
     "486": {
-      "ativa": true,
-      "atualizada_em": "2026-12-07T08:51:32.126821-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-13T12:58:57.363815-03:00",
       "coletada_em": "2026-12-04T14:58:53.999918-03:00",
       "desconto_pct": 45,
       "fonte": "promobit",
@@ -85761,7 +85803,7 @@
     },
     "499": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T23:04:54.799952-03:00",
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
       "coletada_em": "2026-12-07T21:50:31.219710-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -86012,8 +86054,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-adidas-adizero-drive-rc-feminino-3316509/"
     },
     "514": {
-      "ativa": true,
-      "atualizada_em": "2026-12-12T23:04:54.799952-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-13T12:59:46.633598-03:00",
       "coletada_em": "2026-12-12T23:04:54.799952-03:00",
       "desconto_pct": 52,
       "fonte": "promobit",
@@ -86027,7 +86069,7 @@
     },
     "515": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T23:04:54.799952-03:00",
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
       "coletada_em": "2026-12-12T23:04:54.799952-03:00",
       "desconto_pct": 55,
       "fonte": "promobit",
@@ -86041,7 +86083,7 @@
     },
     "516": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T23:04:54.799952-03:00",
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
       "coletada_em": "2026-12-12T23:04:54.799952-03:00",
       "desconto_pct": 60,
       "fonte": "promobit",
@@ -86052,6 +86094,34 @@
       "preco_de": 399.99,
       "produto_id": 3,
       "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-mizuno-atlantis-2-3321286/"
+    },
+    "517": {
+      "ativa": true,
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "coletada_em": "2026-12-13T12:52:52.381614-03:00",
+      "desconto_pct": 43,
+      "fonte": "promobit",
+      "hash_unico": "6bdfe36ce2be3de3fe551a6e26298a7d",
+      "id": 517,
+      "loja": "Futfanatics",
+      "preco_atual": 514.72,
+      "preco_de": 899.9,
+      "produto_id": 204,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-adidas-adizero-drive-rc-feminino-3318998/"
+    },
+    "518": {
+      "ativa": true,
+      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "coletada_em": "2026-12-13T12:52:52.381614-03:00",
+      "desconto_pct": 16,
+      "fonte": "promobit",
+      "hash_unico": "c79504ff0434addd2bca533ba92143be",
+      "id": 518,
+      "loja": "Amazon",
+      "preco_atual": 134.0,
+      "preco_de": 159.8,
+      "produto_id": 205,
+      "url": "https://www.promobit.com.br/oferta/tenis-infantil-menino-fila-play-preto-36-3322743/"
     },
     "52": {
       "ativa": false,
@@ -86251,7 +86321,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-12T23:09:50.264693-03:00",
+      "atualizada_em": "2026-12-13T12:57:31.080727-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 44,
       "fonte": "americanas",
@@ -87835,6 +87905,24 @@
       "marca": "Nike",
       "titulo_normalizado": "tenis nike v2k run feminino",
       "titulo_original": "Tênis Nike V2k Run Feminino"
+    },
+    "204": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-13T12:52:52.381802-03:00",
+      "id": 204,
+      "imagem_url": "https://i.promobit.com.br/268/496459460817970825434543922317.png",
+      "marca": "Adidas",
+      "titulo_normalizado": "tenis de corrida adidas adizero drive rc feminino",
+      "titulo_original": "Tenis de Corrida Adidas Adizero Drive RC Feminino"
+    },
+    "205": {
+      "categoria": "infantil",
+      "criado_em": "2026-12-13T12:52:52.381917-03:00",
+      "id": 205,
+      "imagem_url": "https://i.promobit.com.br/268/693747569017971333331311385583.jpg",
+      "marca": "Tenis infantil masc",
+      "titulo_normalizado": "tenis infantil menino fila play preto 36",
+      "titulo_original": "Tênis Infantil Menino Fila Play Preto 36"
     },
     "21": {
       "categoria": "cabelo",
