@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 519,
+    "oferta": 521,
     "produto": 206
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-13T12:58:48.788268-03:00",
+      "ultima_coleta_em": "2026-12-14T21:03:36.974316-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,15 +15,15 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-13T12:57:31.080950-03:00",
+      "ultima_coleta_em": "2026-12-14T21:02:06.077291-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 1,
+      "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
     },
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-13T12:57:57.218794-03:00",
+      "ultima_coleta_em": "2026-12-14T21:02:32.010143-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-13T12:55:44.653136-03:00",
+      "ultima_coleta_em": "2026-12-14T21:00:06.599081-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-13T12:56:26.613729-03:00",
+      "ultima_coleta_em": "2026-12-14T21:00:48.564657-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-13T12:54:41.948871-03:00",
+      "ultima_coleta_em": "2026-12-14T20:59:04.460743-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-13T12:55:13.057427-03:00",
+      "ultima_coleta_em": "2026-12-14T20:59:35.417073-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-13T12:53:19.410382-03:00",
+      "ultima_coleta_em": "2026-12-14T20:57:41.189426-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-13T12:52:57.947280-03:00",
+      "ultima_coleta_em": "2026-12-14T20:57:19.563173-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 6,
+      "ultima_coleta_qtd": 4,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-13T12:53:53.126724-03:00",
+      "ultima_coleta_em": "2026-12-14T20:58:15.389264-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76255,6 +76255,31 @@
       "oferta_id": 65,
       "preco": 20.99,
       "registrado_em": "2026-12-13T12:57:31.080727-03:00"
+    },
+    {
+      "oferta_id": 519,
+      "preco": 263.15,
+      "registrado_em": "2026-12-14T20:57:19.562881-03:00"
+    },
+    {
+      "oferta_id": 520,
+      "preco": 18.0,
+      "registrado_em": "2026-12-14T20:57:19.562881-03:00"
+    },
+    {
+      "oferta_id": 499,
+      "preco": 20.46,
+      "registrado_em": "2026-12-14T20:57:19.562881-03:00"
+    },
+    {
+      "oferta_id": 518,
+      "preco": 134.0,
+      "registrado_em": "2026-12-14T20:57:19.562881-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 37.29,
+      "registrado_em": "2026-12-14T21:04:47.970674-03:00"
     }
   ],
   "notificacoes": [
@@ -85564,8 +85589,8 @@
       "url": "https://www.promobit.com.br/oferta/shampoo-250ml-lola-cosmetics-morte-subita-3291988/"
     },
     "483": {
-      "ativa": true,
-      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-14T21:03:42.143819-03:00",
       "coletada_em": "2026-12-04T06:14:28.074157-03:00",
       "desconto_pct": 56,
       "fonte": "promobit",
@@ -85803,7 +85828,7 @@
     },
     "499": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "atualizada_em": "2026-12-14T20:57:19.562881-03:00",
       "coletada_em": "2026-12-07T21:50:31.219710-03:00",
       "desconto_pct": 66,
       "fonte": "promobit",
@@ -85998,8 +86023,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-mizuno-atlantis-2-2867705/"
     },
     "510": {
-      "ativa": true,
-      "atualizada_em": "2026-12-11T00:20:32.162305-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-14T21:04:16.554999-03:00",
       "coletada_em": "2026-12-11T00:20:32.162305-03:00",
       "desconto_pct": 46,
       "fonte": "promobit",
@@ -86111,7 +86136,7 @@
     },
     "518": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "atualizada_em": "2026-12-14T20:57:19.562881-03:00",
       "coletada_em": "2026-12-13T12:52:52.381614-03:00",
       "desconto_pct": 16,
       "fonte": "promobit",
@@ -86122,6 +86147,20 @@
       "preco_de": 159.8,
       "produto_id": 205,
       "url": "https://www.promobit.com.br/oferta/tenis-infantil-menino-fila-play-preto-36-3322743/"
+    },
+    "519": {
+      "ativa": false,
+      "atualizada_em": "2026-12-14T20:57:19.562881-03:00",
+      "coletada_em": "2026-12-14T20:57:19.562881-03:00",
+      "desconto_pct": 25,
+      "fonte": "promobit",
+      "hash_unico": "59732690420557a7738ab372a27d0b3f",
+      "id": 519,
+      "loja": "Mercado Livre",
+      "preco_atual": 263.15,
+      "preco_de": 349.99,
+      "produto_id": 9,
+      "url": "https://www.promobit.com.br/oferta/tenis-nike-run-defy-feminino-3326167/"
     },
     "52": {
       "ativa": false,
@@ -86136,6 +86175,20 @@
       "preco_de": 59.9,
       "produto_id": 2,
       "url": "https://www.promobit.com.br/oferta/rapunzel-milk-leave-in-spray-250ml-lola-cosmetics-2868938/"
+    },
+    "520": {
+      "ativa": false,
+      "atualizada_em": "2026-12-14T20:57:19.562881-03:00",
+      "coletada_em": "2026-12-14T20:57:19.562881-03:00",
+      "desconto_pct": 64,
+      "fonte": "promobit",
+      "hash_unico": "60227a4dd2badd411759621e87bebd45",
+      "id": 520,
+      "loja": "Amazon",
+      "preco_atual": 18.0,
+      "preco_de": 49.9,
+      "produto_id": 20,
+      "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-200g-lola-cosmetics-3323871/"
     },
     "53": {
       "ativa": false,
@@ -86321,14 +86374,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-13T12:57:31.080727-03:00",
+      "atualizada_em": "2026-12-14T21:04:47.970638-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 44,
+      "desconto_pct": 0,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 20.99,
+      "preco_atual": 37.29,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
