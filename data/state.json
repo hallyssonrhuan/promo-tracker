@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 521,
+    "oferta": 522,
     "produto": 206
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-15T15:03:35.044315-03:00",
+      "ultima_coleta_em": "2026-12-16T05:23:49.309897-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-15T15:02:16.427489-03:00",
+      "ultima_coleta_em": "2026-12-16T05:22:30.397831-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-15T15:02:42.459144-03:00",
+      "ultima_coleta_em": "2026-12-16T05:22:56.546410-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-15T14:59:55.307517-03:00",
+      "ultima_coleta_em": "2026-12-16T05:20:39.579593-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-15T15:00:37.222537-03:00",
+      "ultima_coleta_em": "2026-12-16T05:21:21.323951-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-15T14:58:52.492758-03:00",
+      "ultima_coleta_em": "2026-12-16T05:19:37.346703-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-15T14:59:23.985453-03:00",
+      "ultima_coleta_em": "2026-12-16T05:20:08.482836-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-15T14:57:28.708640-03:00",
+      "ultima_coleta_em": "2026-12-16T05:18:13.436102-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-15T14:57:07.075937-03:00",
+      "ultima_coleta_em": "2026-12-16T05:17:51.651738-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-15T14:58:03.312251-03:00",
+      "ultima_coleta_em": "2026-12-16T05:18:48.069079-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76280,6 +76280,11 @@
       "oferta_id": 65,
       "preco": 37.29,
       "registrado_em": "2026-12-14T21:04:47.970674-03:00"
+    },
+    {
+      "oferta_id": 521,
+      "preco": 566.92,
+      "registrado_em": "2026-12-16T05:17:47.736939-03:00"
     }
   ],
   "notificacoes": [
@@ -86189,6 +86194,20 @@
       "preco_de": 49.9,
       "produto_id": 20,
       "url": "https://www.promobit.com.br/oferta/dream-cream-mascara-de-hidratacao-200g-lola-cosmetics-3323871/"
+    },
+    "521": {
+      "ativa": true,
+      "atualizada_em": "2026-12-16T05:17:47.736939-03:00",
+      "coletada_em": "2026-12-16T05:17:47.736939-03:00",
+      "desconto_pct": 37,
+      "fonte": "promobit",
+      "hash_unico": "c071076fae9df3200e95fba0708a1f00",
+      "id": 521,
+      "loja": "Futfanatics",
+      "preco_atual": 566.92,
+      "preco_de": 899.9,
+      "produto_id": 37,
+      "url": "https://www.promobit.com.br/oferta/tenis-adidas-adizero-drive-rc-feminino-3329761/"
     },
     "53": {
       "ativa": false,
