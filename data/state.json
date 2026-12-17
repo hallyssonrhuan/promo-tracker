@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 524,
-    "produto": 207
+    "oferta": 525,
+    "produto": 208
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-17T03:46:36.299242-03:00",
+      "ultima_coleta_em": "2026-12-17T10:51:40.683540-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,15 +15,15 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-17T03:45:05.925710-03:00",
+      "ultima_coleta_em": "2026-12-17T10:50:21.515951-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
     },
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-17T03:45:32.252098-03:00",
+      "ultima_coleta_em": "2026-12-17T10:50:47.701770-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-17T03:43:08.252419-03:00",
+      "ultima_coleta_em": "2026-12-17T10:48:18.045049-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-17T03:43:50.242647-03:00",
+      "ultima_coleta_em": "2026-12-17T10:48:59.686319-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-17T03:42:05.658086-03:00",
+      "ultima_coleta_em": "2026-12-17T10:47:15.207673-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-17T03:42:37.101831-03:00",
+      "ultima_coleta_em": "2026-12-17T10:47:46.451582-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-17T03:40:43.838291-03:00",
+      "ultima_coleta_em": "2026-12-17T10:45:51.006759-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-17T03:40:22.449884-03:00",
+      "ultima_coleta_em": "2026-12-17T10:45:29.432436-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 2,
+      "ultima_coleta_qtd": 3,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-17T03:41:17.207947-03:00",
+      "ultima_coleta_em": "2026-12-17T10:46:26.067574-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76295,6 +76295,26 @@
       "oferta_id": 523,
       "preco": 699.99,
       "registrado_em": "2026-12-17T03:40:14.952911-03:00"
+    },
+    {
+      "oferta_id": 522,
+      "preco": 499.99,
+      "registrado_em": "2026-12-17T10:45:23.839968-03:00"
+    },
+    {
+      "oferta_id": 523,
+      "preco": 699.99,
+      "registrado_em": "2026-12-17T10:45:23.839968-03:00"
+    },
+    {
+      "oferta_id": 524,
+      "preco": 387.19,
+      "registrado_em": "2026-12-17T10:45:23.839968-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 24.99,
+      "registrado_em": "2026-12-17T10:50:17.089860-03:00"
     }
   ],
   "notificacoes": [
@@ -79636,6 +79656,20 @@
       "oferta_id": 517,
       "sucesso": false,
       "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-17T10:45:29.432269-03:00",
+      "erro": "telegram: chat=-1003941125017: HTTP 400 {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: chat not found\"}",
+      "oferta_id": 524,
+      "sucesso": false,
+      "tipo": "nova"
+    },
+    {
+      "enviada_em": "2026-12-17T10:50:21.515696-03:00",
+      "erro": "telegram: chat=-1003941125017: ",
+      "oferta_id": 65,
+      "sucesso": false,
+      "tipo": "baixou"
     }
   ],
   "ofertas": {
@@ -86221,7 +86255,7 @@
     },
     "522": {
       "ativa": true,
-      "atualizada_em": "2026-12-17T03:40:14.952911-03:00",
+      "atualizada_em": "2026-12-17T10:45:23.839968-03:00",
       "coletada_em": "2026-12-17T03:40:14.952911-03:00",
       "desconto_pct": 44,
       "fonte": "promobit",
@@ -86235,7 +86269,7 @@
     },
     "523": {
       "ativa": true,
-      "atualizada_em": "2026-12-17T03:40:14.952911-03:00",
+      "atualizada_em": "2026-12-17T10:45:23.839968-03:00",
       "coletada_em": "2026-12-17T03:40:14.952911-03:00",
       "desconto_pct": 50,
       "fonte": "promobit",
@@ -86246,6 +86280,20 @@
       "preco_de": 1399.99,
       "produto_id": 176,
       "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-28-feminino-3332741/"
+    },
+    "524": {
+      "ativa": true,
+      "atualizada_em": "2026-12-17T10:45:23.839968-03:00",
+      "coletada_em": "2026-12-17T10:45:23.839968-03:00",
+      "desconto_pct": 61,
+      "fonte": "promobit",
+      "hash_unico": "2ca92e9644f854367d434e9277acae09",
+      "id": 524,
+      "loja": "Centauro",
+      "preco_atual": 387.19,
+      "preco_de": 999.99,
+      "produto_id": 207,
+      "url": "https://www.promobit.com.br/oferta/tenis-nike-air-zoom-pegasus-41-feminino-3331295/"
     },
     "53": {
       "ativa": false,
@@ -86431,14 +86479,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-14T21:04:47.970638-03:00",
+      "atualizada_em": "2026-12-17T10:50:17.089860-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 0,
+      "desconto_pct": 33,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 37.29,
+      "preco_atual": 24.99,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
@@ -88042,6 +88090,15 @@
       "marca": "Asics",
       "titulo_normalizado": "tenis de corrida asics gel-cumulus 28 feminino",
       "titulo_original": "Tenis de Corrida Asics Gel-Cumulus 28 Feminino"
+    },
+    "207": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-17T10:45:23.840195-03:00",
+      "id": 207,
+      "imagem_url": "https://i.promobit.com.br/268/441540912117974224139547984116.png",
+      "marca": "Nike",
+      "titulo_normalizado": "tenis nike air zoom pegasus 41 - feminino",
+      "titulo_original": "Tênis Nike Air Zoom Pegasus 41 - Feminino"
     },
     "21": {
       "categoria": "cabelo",
