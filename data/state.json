@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 522,
-    "produto": 206
+    "oferta": 524,
+    "produto": 207
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-16T21:51:09.230566-03:00",
+      "ultima_coleta_em": "2026-12-17T03:46:36.299242-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-16T21:49:50.184130-03:00",
+      "ultima_coleta_em": "2026-12-17T03:45:05.925710-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-16T21:50:16.346408-03:00",
+      "ultima_coleta_em": "2026-12-17T03:45:32.252098-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-16T21:47:54.557819-03:00",
+      "ultima_coleta_em": "2026-12-17T03:43:08.252419-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-16T21:48:36.699811-03:00",
+      "ultima_coleta_em": "2026-12-17T03:43:50.242647-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-16T21:46:51.584123-03:00",
+      "ultima_coleta_em": "2026-12-17T03:42:05.658086-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-16T21:47:23.323967-03:00",
+      "ultima_coleta_em": "2026-12-17T03:42:37.101831-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-16T21:45:27.197763-03:00",
+      "ultima_coleta_em": "2026-12-17T03:40:43.838291-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-16T21:45:05.727649-03:00",
+      "ultima_coleta_em": "2026-12-17T03:40:22.449884-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 2,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-16T21:46:01.929480-03:00",
+      "ultima_coleta_em": "2026-12-17T03:41:17.207947-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76285,6 +76285,16 @@
       "oferta_id": 521,
       "preco": 566.92,
       "registrado_em": "2026-12-16T05:17:47.736939-03:00"
+    },
+    {
+      "oferta_id": 522,
+      "preco": 499.99,
+      "registrado_em": "2026-12-17T03:40:14.952911-03:00"
+    },
+    {
+      "oferta_id": 523,
+      "preco": 699.99,
+      "registrado_em": "2026-12-17T03:40:14.952911-03:00"
     }
   ],
   "notificacoes": [
@@ -86209,6 +86219,34 @@
       "produto_id": 37,
       "url": "https://www.promobit.com.br/oferta/tenis-adidas-adizero-drive-rc-feminino-3329761/"
     },
+    "522": {
+      "ativa": true,
+      "atualizada_em": "2026-12-17T03:40:14.952911-03:00",
+      "coletada_em": "2026-12-17T03:40:14.952911-03:00",
+      "desconto_pct": 44,
+      "fonte": "promobit",
+      "hash_unico": "2eb1781834ac8fbcb532e6a29a233465",
+      "id": 522,
+      "loja": "Netshoes",
+      "preco_atual": 499.99,
+      "preco_de": 899.99,
+      "produto_id": 206,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-asics-gel-cumulus-28-feminino-3332983/"
+    },
+    "523": {
+      "ativa": true,
+      "atualizada_em": "2026-12-17T03:40:14.952911-03:00",
+      "coletada_em": "2026-12-17T03:40:14.952911-03:00",
+      "desconto_pct": 50,
+      "fonte": "promobit",
+      "hash_unico": "3bb1ee274bd2d010ad85da4beea8f2c5",
+      "id": 523,
+      "loja": "Netshoes",
+      "preco_atual": 699.99,
+      "preco_de": 1399.99,
+      "produto_id": 176,
+      "url": "https://www.promobit.com.br/oferta/tenis-asics-gel-nimbus-28-feminino-3332741/"
+    },
     "53": {
       "ativa": false,
       "atualizada_em": "2026-06-26T02:55:56.349128-03:00",
@@ -87995,6 +88033,15 @@
       "marca": "Tenis infantil masc",
       "titulo_normalizado": "tenis infantil menino fila play preto 36",
       "titulo_original": "Tênis Infantil Menino Fila Play Preto 36"
+    },
+    "206": {
+      "categoria": "corrida",
+      "criado_em": "2026-12-17T03:40:14.952972-03:00",
+      "id": 206,
+      "imagem_url": "https://i.promobit.com.br/268/447014882817974478036490086486.png",
+      "marca": "Asics",
+      "titulo_normalizado": "tenis de corrida asics gel-cumulus 28 feminino",
+      "titulo_original": "Tenis de Corrida Asics Gel-Cumulus 28 Feminino"
     },
     "21": {
       "categoria": "cabelo",
