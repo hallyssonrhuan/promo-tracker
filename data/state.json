@@ -7,7 +7,7 @@
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-23T12:12:13.001226-03:00",
+      "ultima_coleta_em": "2026-12-23T17:41:41.295587-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-23T12:10:53.389179-03:00",
+      "ultima_coleta_em": "2026-12-23T17:40:23.078242-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-23T12:11:19.650408-03:00",
+      "ultima_coleta_em": "2026-12-23T17:40:49.461665-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-23T12:08:41.281342-03:00",
+      "ultima_coleta_em": "2026-12-23T17:38:26.998392-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-23T12:09:23.068066-03:00",
+      "ultima_coleta_em": "2026-12-23T17:39:08.838035-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-23T12:07:38.218404-03:00",
+      "ultima_coleta_em": "2026-12-23T17:37:23.896099-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-23T12:08:09.976143-03:00",
+      "ultima_coleta_em": "2026-12-23T17:37:55.603575-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-23T12:06:13.813092-03:00",
+      "ultima_coleta_em": "2026-12-23T17:36:02.111852-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,7 +71,7 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-23T12:05:52.341519-03:00",
+      "ultima_coleta_em": "2026-12-23T17:35:40.664736-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -79,7 +79,7 @@
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-23T12:06:48.703950-03:00",
+      "ultima_coleta_em": "2026-12-23T17:36:35.487740-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76470,6 +76470,11 @@
       "oferta_id": 65,
       "preco": 24.99,
       "registrado_em": "2026-12-23T12:10:53.388915-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 24.99,
+      "registrado_em": "2026-12-23T17:40:23.077966-03:00"
     }
   ],
   "notificacoes": [
@@ -86325,8 +86330,8 @@
       "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-feminino-mizuno-atlantis-2-3321286/"
     },
     "517": {
-      "ativa": true,
-      "atualizada_em": "2026-12-13T12:52:52.381614-03:00",
+      "ativa": false,
+      "atualizada_em": "2026-12-23T17:42:26.743641-03:00",
       "coletada_em": "2026-12-13T12:52:52.381614-03:00",
       "desconto_pct": 43,
       "fonte": "promobit",
@@ -86634,7 +86639,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-23T12:10:53.388915-03:00",
+      "atualizada_em": "2026-12-23T17:40:23.077966-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 33,
       "fonte": "americanas",
