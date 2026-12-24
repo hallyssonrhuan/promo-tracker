@@ -7,7 +7,7 @@
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2026-12-24T03:50:57.730404-03:00",
+      "ultima_coleta_em": "2026-12-24T11:31:05.410285-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2026-12-24T03:49:39.251125-03:00",
+      "ultima_coleta_em": "2026-12-24T11:29:48.200675-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2026-12-24T03:50:05.732770-03:00",
+      "ultima_coleta_em": "2026-12-24T11:30:14.581438-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2026-12-24T03:47:56.159373-03:00",
+      "ultima_coleta_em": "2026-12-24T11:27:53.963197-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2026-12-24T03:48:37.864421-03:00",
+      "ultima_coleta_em": "2026-12-24T11:28:35.755817-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2026-12-24T03:46:53.542872-03:00",
+      "ultima_coleta_em": "2026-12-24T11:26:51.724606-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2026-12-24T03:47:24.917079-03:00",
+      "ultima_coleta_em": "2026-12-24T11:27:22.895237-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2026-12-24T03:45:30.874579-03:00",
+      "ultima_coleta_em": "2026-12-24T11:25:29.117314-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,7 +71,7 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2026-12-24T03:45:09.441343-03:00",
+      "ultima_coleta_em": "2026-12-24T11:25:07.627515-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -79,7 +79,7 @@
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2026-12-24T03:46:04.767383-03:00",
+      "ultima_coleta_em": "2026-12-24T11:26:02.936839-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76485,6 +76485,11 @@
       "oferta_id": 65,
       "preco": 24.99,
       "registrado_em": "2026-12-24T03:49:39.250883-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 26.99,
+      "registrado_em": "2026-12-24T11:29:48.200474-03:00"
     }
   ],
   "notificacoes": [
@@ -86649,14 +86654,14 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2026-12-24T03:49:39.250883-03:00",
+      "atualizada_em": "2026-12-24T11:29:48.200474-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
-      "desconto_pct": 33,
+      "desconto_pct": 28,
       "fonte": "americanas",
       "hash_unico": "21d646ac7995f14e92b8e58d27de2a16",
       "id": 65,
       "loja": "Americanas",
-      "preco_atual": 24.99,
+      "preco_atual": 26.99,
       "preco_de": 37.29,
       "produto_id": 47,
       "url": "https://www.americanas.com.br/kit-euroderm-gelato-pistache---vanilla---body-splash-200ml---manteiga-hidratante-200ml/p"
