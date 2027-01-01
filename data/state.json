@@ -1,13 +1,13 @@
 {
   "_next_id": {
-    "oferta": 525,
-    "produto": 208
+    "oferta": 527,
+    "produto": 209
   },
   "fontes": {
     "amazon": {
       "ativa": true,
       "nome": "amazon",
-      "ultima_coleta_em": "2027-01-01T01:03:28.056832-03:00",
+      "ultima_coleta_em": "2027-01-01T09:05:03.313329-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -15,7 +15,7 @@
     "americanas": {
       "ativa": true,
       "nome": "americanas",
-      "ultima_coleta_em": "2027-01-01T01:02:09.212151-03:00",
+      "ultima_coleta_em": "2027-01-01T09:02:07.789382-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 1,
       "ultima_coleta_status": "ok"
@@ -23,7 +23,7 @@
     "belezanaweb": {
       "ativa": true,
       "nome": "belezanaweb",
-      "ultima_coleta_em": "2027-01-01T01:02:35.734261-03:00",
+      "ultima_coleta_em": "2027-01-01T09:02:33.892575-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -31,7 +31,7 @@
     "centauro": {
       "ativa": true,
       "nome": "centauro",
-      "ultima_coleta_em": "2027-01-01T01:00:20.586738-03:00",
+      "ultima_coleta_em": "2027-01-01T09:00:25.245071-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -39,7 +39,7 @@
     "magazineluiza": {
       "ativa": true,
       "nome": "magazineluiza",
-      "ultima_coleta_em": "2027-01-01T01:01:03.069732-03:00",
+      "ultima_coleta_em": "2027-01-01T09:01:06.517331-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -47,7 +47,7 @@
     "mercadolivre": {
       "ativa": true,
       "nome": "mercadolivre",
-      "ultima_coleta_em": "2027-01-01T00:59:17.544664-03:00",
+      "ultima_coleta_em": "2027-01-01T08:59:23.428383-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -55,7 +55,7 @@
     "netshoes": {
       "ativa": true,
       "nome": "netshoes",
-      "ultima_coleta_em": "2027-01-01T00:59:49.159723-03:00",
+      "ultima_coleta_em": "2027-01-01T08:59:54.322258-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -63,7 +63,7 @@
     "pelando": {
       "ativa": true,
       "nome": "pelando",
-      "ultima_coleta_em": "2027-01-01T00:57:54.540290-03:00",
+      "ultima_coleta_em": "2027-01-01T08:58:01.956670-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -71,15 +71,15 @@
     "promobit": {
       "ativa": true,
       "nome": "promobit",
-      "ultima_coleta_em": "2027-01-01T00:57:32.828123-03:00",
+      "ultima_coleta_em": "2027-01-01T08:57:40.648187-03:00",
       "ultima_coleta_erro": null,
-      "ultima_coleta_qtd": 0,
+      "ultima_coleta_qtd": 2,
       "ultima_coleta_status": "ok"
     },
     "zoom": {
       "ativa": true,
       "nome": "zoom",
-      "ultima_coleta_em": "2027-01-01T00:58:28.444814-03:00",
+      "ultima_coleta_em": "2027-01-01T08:58:35.167684-03:00",
       "ultima_coleta_erro": null,
       "ultima_coleta_qtd": 0,
       "ultima_coleta_status": "ok"
@@ -76640,6 +76640,21 @@
       "oferta_id": 65,
       "preco": 26.99,
       "registrado_em": "2027-01-01T01:02:09.211912-03:00"
+    },
+    {
+      "oferta_id": 525,
+      "preco": 334.39,
+      "registrado_em": "2027-01-01T08:57:34.130749-03:00"
+    },
+    {
+      "oferta_id": 526,
+      "preco": 554.32,
+      "registrado_em": "2027-01-01T08:57:34.130749-03:00"
+    },
+    {
+      "oferta_id": 65,
+      "preco": 26.99,
+      "registrado_em": "2027-01-01T09:02:07.789210-03:00"
     }
   ],
   "notificacoes": [
@@ -86620,6 +86635,34 @@
       "produto_id": 207,
       "url": "https://www.promobit.com.br/oferta/tenis-nike-air-zoom-pegasus-41-feminino-3331295/"
     },
+    "525": {
+      "ativa": true,
+      "atualizada_em": "2027-01-01T08:57:34.130749-03:00",
+      "coletada_em": "2027-01-01T08:57:34.130749-03:00",
+      "desconto_pct": 52,
+      "fonte": "promobit",
+      "hash_unico": "875645c4a14f50b8124098c5b4c29beb",
+      "id": 525,
+      "loja": "Centauro",
+      "preco_atual": 334.39,
+      "preco_de": 699.99,
+      "produto_id": 208,
+      "url": "https://www.promobit.com.br/oferta/tenis-adidas-supernova-lightflow-feminino-3367604/"
+    },
+    "526": {
+      "ativa": true,
+      "atualizada_em": "2027-01-01T08:57:34.130749-03:00",
+      "coletada_em": "2027-01-01T08:57:34.130749-03:00",
+      "desconto_pct": 38,
+      "fonte": "promobit",
+      "hash_unico": "030779cc1c9087b6431c7740ea966baa",
+      "id": 526,
+      "loja": "Futfanatics",
+      "preco_atual": 554.32,
+      "preco_de": 899.9,
+      "produto_id": 204,
+      "url": "https://www.promobit.com.br/oferta/tenis-de-corrida-adidas-adizero-drive-rc-feminino-3366534/"
+    },
     "53": {
       "ativa": false,
       "atualizada_em": "2026-06-26T02:55:56.349128-03:00",
@@ -86804,7 +86847,7 @@
     },
     "65": {
       "ativa": true,
-      "atualizada_em": "2027-01-01T01:02:09.211912-03:00",
+      "atualizada_em": "2027-01-01T09:02:07.789210-03:00",
       "coletada_em": "2026-06-24T09:43:45.342507-03:00",
       "desconto_pct": 28,
       "fonte": "americanas",
@@ -88424,6 +88467,15 @@
       "marca": "Nike",
       "titulo_normalizado": "tenis nike air zoom pegasus 41 - feminino",
       "titulo_original": "Tênis Nike Air Zoom Pegasus 41 - Feminino"
+    },
+    "208": {
+      "categoria": "corrida",
+      "criado_em": "2027-01-01T08:57:34.130799-03:00",
+      "id": 208,
+      "imagem_url": "https://i.promobit.com.br/static/p/268/537733907717987077525926660248.jpg",
+      "marca": "Adidas",
+      "titulo_normalizado": "tenis adidas supernova lightflow feminino",
+      "titulo_original": "Tênis Adidas Supernova Lightflow Feminino"
     },
     "21": {
       "categoria": "cabelo",
